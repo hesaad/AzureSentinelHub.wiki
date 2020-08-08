@@ -1,6 +1,6 @@
 Here's the complete code view of "Microsoft Teams CallRecords Activity Logs" logic app, simple create a new Playbook, amend the code view and ensure of adding the correct workspace subscription ID and resource group under azureloganalyticsdatacollector:
 
-{
+`{
     "definition": {
         "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
         "actions": {
@@ -174,3 +174,4 @@ Here's the complete code view of "Microsoft Teams CallRecords Activity Logs" log
 }
 
 
+`
